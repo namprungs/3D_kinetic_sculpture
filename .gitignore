@@ -1,0 +1,9 @@
+# ignores following folders
+bin/
+build/
+out/
+.vs/
+**/.vs/
+*.vcxproj.user
+out/
+build/
